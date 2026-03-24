@@ -1,0 +1,18 @@
+.band {
+    position: fixed;
+    left: -50vw;
+    width: 200vw;
+    height: calc(tan(var(--band-rotation, 8deg)) * 100vw + var(--band-thickness, 50px));
+    background: #f5c340;
+    pointer-events: none;
+    z-index: 100;
+    will-change: transform;
+}
+
+.band--top {
+    top: -30px;
+}
+
+.band--bottom {
+    bottom: -30px;
+}
